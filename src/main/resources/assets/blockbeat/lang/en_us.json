@@ -1,0 +1,8 @@
+{
+  "key.category.blockbeat.main": "BlockBeat",
+  "key.blockbeat.open": "Open BlockBeat",
+  "key.blockbeat.toggle": "Play / Pause",
+  "key.blockbeat.next": "Next song",
+  "key.blockbeat.previous": "Previous song",
+  "key.blockbeat.stop": "Stop"
+}

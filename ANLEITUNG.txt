@@ -1,0 +1,34 @@
+BlockBeat 1.0.0 - Fabric 1.21.11
+================================
+
+1) MOD BAUEN (Windows, einmalig)
+   - Java 21 (JDK) installieren, z. B. "Temurin 21" von adoptium.net
+     (beim Installieren "Set JAVA_HOME" aktivieren)
+   - Diese ZIP entpacken
+   - Doppelklick auf BAUEN.bat (Internet nötig, dauert beim ersten Mal einige Minuten)
+   - Ergebnis: build\libs\blockbeat-1.0.0.jar
+
+2) INSTALLIEREN
+   In den Ordner .minecraft\mods kommen:
+   - blockbeat-1.0.0.jar
+   - Fabric API für 1.21.11
+   - Simple Voice Chat für Fabric 1.21.11
+   Außerdem muss der Fabric Loader für 1.21.11 installiert sein.
+   Der Server braucht Simple Voice Chat ebenfalls. Die anderen brauchen BlockBeat NICHT.
+
+3) BENUTZEN
+   - Taste B öffnet BlockBeat (änderbar unter Optionen > Steuerung > Tastenbelegung)
+   - Pause, Weiter, Zurück und Stopp kannst du dort auch auf Tasten legen
+   - MP3, WAV, OGG ins Spielfenster ziehen oder in .minecraft\blockbeat\musik legen,
+     dann "Neu laden"
+   - Dateiname "Künstler - Titel.mp3" wird automatisch erkannt
+   - + bei einem Song: zu Playlist hinzufügen. In einer Playlist entfernt der Strich den Song
+   - Songtext: Datei mit gleichem Namen und Endung .lrc (mit Zeiten) oder .txt dazulegen
+   - Regler "Andere" = wie laut die anderen es hören, "Ich" = wie laut du es hörst
+
+WENN ETWAS NICHT GEHT
+   - "Voice Chat nicht verbunden": Du brauchst einen Server mit Simple Voice Chat.
+     Einzelspieler geht nur, wenn du die Welt im LAN öffnest. Voice Chat nicht deaktivieren.
+   - Klingt die Musik bei anderen dumpf: Frag den Serverbetreiber nach der
+     Voice-Chat-Einstellung codec=AUDIO.
+   - Manche Server verbieten Musik im Voice Chat. Schau in die Regeln.

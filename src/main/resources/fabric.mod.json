@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "blockbeat",
+  "version": "${version}",
+  "name": "BlockBeat",
+  "description": "Musik-Player mit Playlists und Songtext, hörbar über Simple Voice Chat.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.blockbeat.mc.BlockBeatClient"],
+    "voicechat": ["de.blockbeat.mc.VoicePlugin"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "voicechat": "*"
+  }
+}
